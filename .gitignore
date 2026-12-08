@@ -1,0 +1,16 @@
+.venv/
+venv/
+vpenev/
+__pycache__/
+*.py[cod]
+.env
+secrets/
+*firebase-adminsdk*.json
+google-services.json
+db.sqlite3
+test_db.sqlite3
+media/
+staticfiles/
+.ruff_cache/
+.idea/
+.vscode/
